@@ -1,0 +1,11 @@
+{
+    "nodes":[
+        {"id":"1","type":"input","data":{"label":"Start"},"position":{"x":100,"y":50}},
+        {"id":"2","data":{"label":"Process"},"position":{"x":300,"y":50}},
+        {"id":"3","type":"output","data":{"label":"End"},"position":{"x":500,"y":50}}
+    ],
+    "edges":[
+        {"id":"el-2","source":"1","target":"2","animated":true},
+        {"id":"e2-3","source":"2","target":"3"}
+    ]
+}
