@@ -9,8 +9,8 @@
      Visual Studio
 
 ## Links: 
-         Github Link -> 
-         Project Link -> 
+         Github Link -> https://github.com/kavyanimmaturi/Dynamic-Diagram-Flow.git
+         Project Link -> https://dynamic-diagram-flow-three.vercel.app/
 
 ## Technologies Used: 
       ReactJS
